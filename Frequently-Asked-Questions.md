@@ -3,7 +3,7 @@ Use a permission manager plugin such as [LuckPerms](https://luckperms.net/).
 
 ## Does it support Folia?
 Yes, it should work properly. If not, please create a GitHub issue.  
-(A Folia-compatible version of LuckPerms can be downloaded [here](https://ci.lucko.me/job/LuckPerms-Folia/))  
+(A Folia-compatible version of LuckPerms can be download at [here](https://ci.lucko.me/job/LuckPerms-Folia/))  
 
 ## How can I enable/disable a feature?
 Edit the `config.yml` file under `plugins/AutoTreeChop`.  
