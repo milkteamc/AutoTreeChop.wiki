@@ -25,4 +25,4 @@ stopChoppingIfDifferentTypes: false
 
 ## More questions?
 
-Join our [Discord server](https://discord.gg/uQ4UXANnP2) and ask in the `#autotreechop` channel.
+Join our [Matrix chat](https://matrix.to/#/#maoyue-dev:matrix.org) and ask in the AutoTreeChop support channel.
